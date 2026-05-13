@@ -11,7 +11,7 @@
      Replace G-XXXXXXXXXX in BOTH places below with your own
      Measurement ID after you create a GA4 property.
      ========================================================= -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=DGL17XD0FV"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DGL17XD0FV"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -185,7 +185,7 @@
   .player-frame iframe {
     display: block;
     width: 100%;
-    height: 480px;
+    height: 352px;
     border: 0;
   }
 
@@ -287,7 +287,7 @@
   /* ====== Responsive ====== */
   @media (max-width: 640px) {
     .notes { grid-template-columns: 1fr; gap: 2rem; }
-    .player-frame iframe { height: 380px; }
+    .player-frame iframe { height: 352px; }
     footer { flex-direction: column; gap: 1rem; align-items: flex-start; }
   }
 </style>
@@ -311,13 +311,14 @@
     <div class="corner tl">Track Selection</div>
 
     <div class="player-frame">
-      <!-- =========================================================
-           SPOTIFY EMBED
-           Replace the src below with your playlist's embed link.
-           Format: https://open.spotify.com/embed/playlist/PLAYLIST_ID?utm_source=generator
-           ========================================================= -->
+      <!-- Spotify embed -->
       <iframe
-        src="https://open.spotify.com/playlist/0PhpoYszU02k8IGbt5JdnX?si=bmM4yu4VRZeP2SG1ul1WOQ&pi=TIXvljvyTDCnW&pt=1b97a4e707863dc4541a9e7c95046d01"
+        data-testid="embed-iframe"
+        src="https://open.spotify.com/embed/playlist/0PhpoYszU02k8IGbt5JdnX?utm_source=generator"
+        width="100%"
+        height="352"
+        frameBorder="0"
+        allowfullscreen=""
         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
         loading="lazy"
         title="Spotify Playlist Player">
